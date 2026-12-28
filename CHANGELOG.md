@@ -1,5 +1,11 @@
 ## Changelog
 
+### [2.1.0] - 2023-11-02
+#### Changed
+- add support for Python 3.13-3.15
+- drop support for Python 3.8-3.10
+- depend on recent rapidfuzz version
+
 ### [2.0.1] - 2023-11-02
 #### Fixed
 - fix version requirement for rapidfuzz
