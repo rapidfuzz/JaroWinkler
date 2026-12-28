@@ -1,6 +1,6 @@
 ## Changelog
 
-### [2.1.0] - 2023-11-02
+### [2.1.0] - 2026-12-28
 #### Changed
 - add support for Python 3.13-3.15
 - drop support for Python 3.8-3.10
